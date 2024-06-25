@@ -20,13 +20,15 @@ Now that you've installed the requirements, it's time to look at the Script's se
 > [!WARNING]
 > DO NOT MESS WITH "n = 1"! This is what helps the Autorun.py script to determine how many loops should it go for.
 
-***
-
-# Fail-safes
+## Fail-safes
 Sometimes, something may happen and you need to abort the script. Not to worry as the script has two fail-safes - the Mouse Box and the End Script Key.
 - Mouse Box stands for a "safe area" the mouse can be dragged to end the script. You can use **MOUSE_EXIT_BOX** to alter the box's size.
 - End Script Key stands for a key you can press to end the script. Use **END_SCRIPT_KEY** to assign to the desired key. 
   - Make sure to hold the key a bit, and not spam it!
 
-# Renaming Scripts
+## Renaming Scripts
 To rename the scripts, you can change the file's name directly. However, remember to edit the [Autorun.py's Line 6](https://github.com/Angrones/Glimmer-and-Gloom/blob/24144cf847fcf36d256b29d7da9dbbd288e299d9/autorun.py#L6), "`from solver import *`" to `from [NAME] import *` with the new name *without* the file extension. Otherwise, Autorun.py will not be able to find the Solver.py file.
+
+---
+# Run the Script
+To run the script, type "cmd" on the folder's address bar, then open Glimmer and Gloom. Drag the wind to the far left edge of the screen to trigger the native vertical double-window display. This should allow you to have both the game and script on view. In the Command Prompt, type "autorun.py" to run the assigned number of round, and enjoy.
