@@ -1,5 +1,5 @@
-- Home
-- Setup
-- Script Setup
-- Confidence & PNGs
-- FAQ & Troubleshooting
+- [Home](https://github.com/Angrones/Glimmer-and-Gloom/wiki)
+- [Setup](https://github.com/Angrones/Glimmer-and-Gloom/wiki/Setup)
+- [Script Setup](https://github.com/Angrones/Glimmer-and-Gloom/wiki/Script-Setup)
+- [Confidence & PNGs](https://github.com/Angrones/Glimmer-and-Gloom/wiki/Confidence-&-PNGs)
+- [FAQ & Troubleshooting](https://github.com/Angrones/Glimmer-and-Gloom/wiki/FAQ-&-Troubleshooting)
