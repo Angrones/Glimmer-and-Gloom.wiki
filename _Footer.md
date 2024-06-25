@@ -1,0 +1,1 @@
+<p align=center">▶ [Setup](https://github.com/Angrones/Glimmer-and-Gloom/wiki/Setup)</p>
