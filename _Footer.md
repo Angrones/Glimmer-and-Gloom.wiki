@@ -1,1 +1,1 @@
-<p align=center">▶ [Setup](https://github.com/Angrones/Glimmer-and-Gloom/wiki/Setup)</p>
+V1.0.0 - README -> Wiki with updated info.
