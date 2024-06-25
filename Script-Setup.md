@@ -32,3 +32,4 @@ To rename the scripts, you can change the file's name directly. However, remembe
 ---
 # Run the Script
 To run the script, type "cmd" on the folder's address bar, then open Glimmer and Gloom. Drag the wind to the far left edge of the screen to trigger the native vertical double-window display. This should allow you to have both the game and script on view. In the Command Prompt, type "autorun.py" to run the assigned number of round, and enjoy.
+<p align="center"><img height="300" src="https://user-images.githubusercontent.com/102916830/198889212-77617e8a-ae71-4444-9951-4d7d7b77b337.png"></p>
