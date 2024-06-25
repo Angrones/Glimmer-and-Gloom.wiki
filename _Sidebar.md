@@ -1,0 +1,5 @@
+- Home
+- Setup
+- Script Setup
+- Confidence & PNGs
+- FAQ & Troubleshooting
